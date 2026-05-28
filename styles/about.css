@@ -1,0 +1,47 @@
+.about-page {
+    margin-top: 50px;
+}
+
+.about-page .section-title {
+    margin-top: 0;
+}
+
+.about-page .line {
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+.about-page .about-inner {
+    align-items: stretch;
+}
+
+.about-page .about-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.about-description {
+    margin-bottom: 30px;
+}
+
+.about-description:last-of-type {
+    margin-bottom: 0;
+}
+
+.btn-about {
+    width: 420px;
+    max-width: 100%;
+    height: 50px;
+    border-radius: 5px;
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    .btn-about {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 0;
+    }
+}

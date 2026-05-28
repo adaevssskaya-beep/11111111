@@ -1,0 +1,201 @@
+.projects-page {
+    margin-top: 0px;
+    margin-bottom: 124px;
+}
+.section-title-projects {
+    font-family: 'Advent Pro', sans-serif;
+    font-size: 27px;
+    font-weight: 500;
+    color: #000000;
+    margin-top: 36px;
+    margin-bottom: 0;
+}
+.projects-page-items {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.project-page-item {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-page-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-page-img {
+    width: 420px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 420 / 588;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.project-page-content {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-page-title {
+    font-family: 'Advent Pro', sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+.project-page-text {
+    font-family: 'Advent Pro', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #000000;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.project-page-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: auto;
+	gap: 20px;
+}
+
+.btn-project-page {
+	
+    width: 420px;
+    height: 44px;
+    font-family: 'Advent Pro', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    background-color: #000000;
+    color: #FFFFFF;
+    border: none;
+    text-align: center;
+    border-radius: 5px;
+    cursor: pointer;
+	flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+    .project-page-img {
+        width: 320px;
+    }
+    
+    .project-page-title {
+        font-size: 22px;
+    }
+    
+    .project-page-text {
+        font-size: 20px;
+    }
+    
+    .btn-project-page {
+        width: 320px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .projects-page {
+        margin-bottom: 60px;
+    }
+    
+    .section-title-projects {
+        font-size: 24px;
+        margin-top: 25px;
+        text-align: center;
+    }
+    
+    .projects-page-items {
+        gap: 40px;
+    }
+    
+    .project-page-item {
+        flex-direction: column;
+    }
+    
+    .project-page-images {
+        justify-content: center;
+    }
+    
+    .project-page-img {
+        width: calc(50% - 10px);
+        min-width: 150px;
+    }
+    
+    .project-page-content {
+        text-align: center;
+    }
+    
+    .project-page-title {
+        font-size: 20px;
+    }
+    
+    .project-page-text {
+        font-size: 18px;
+    }
+    
+    .project-page-buttons {
+        justify-content: center;
+    }
+    
+    .btn-project-page {
+        width: 250px;
+        font-size: 18px;
+        height: 42px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .btn-about {
+        width: 350px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-page {
+        margin-top: 30px;
+    }
+    
+    .about-page .section-title {
+        text-align: center;
+    }
+    
+    .about-page .about-inner {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .about-page .about-text {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    .about-description {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+    
+    .btn-about {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+        font-size: 18px;
+        height: 45px;
+    }
+    
+    .about-page .about-images {
+        justify-content: center;
+    }
+}
